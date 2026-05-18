@@ -1,0 +1,25 @@
+#include<iostream>
+using namespace std;
+int main(){
+
+    int CURBAL,with,AVLBAL;
+
+    cout<<"CUR BAL:";
+    cin>>CURBAL;
+
+    cout<<"Withdraw BAL:";
+    cin>>with;
+
+    AVLBAL=CURBAL-with;
+
+    if(AVLBAL>0){
+
+            cout<<"Avl bal:"<<AVLBAL;
+
+    }
+    else{
+        cout<<"insufficient bal";
+    }
+
+return 0;
+}
